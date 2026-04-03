@@ -40,13 +40,10 @@ opendbc/
 ## Installation
 
 Clone the repository:
-
+```bash
 git clone https://github.com/avinashumeshsarma/opendbc-python.git
 cd opendbc-python
-
-(Optional)
-
-pip install -r requirements.txt
+```
 
 ---
 
@@ -54,6 +51,7 @@ pip install -r requirements.txt
 
 Initialize Parser:
 
+```python
 from opendbc.can.parser import CANParser
 
 parser = CANParser(
@@ -61,15 +59,15 @@ parser = CANParser(
     [("STEER_ANGLE_SENSOR", 50)],
     0
 )
-
+```
 ---
 
 Initialize Packer:
-
+```python
 from opendbc.can.packer import CANPacker
 
 packer = CANPacker("toyota_prius_2010_pt")
-
+```
 ---
 
 ## Adding DBC Files
